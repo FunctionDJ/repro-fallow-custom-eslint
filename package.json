@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "scripts": {
+    "lint": "eslint -c .config/eslint.config.js"
+  },
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.3.0"
+  }
+}
